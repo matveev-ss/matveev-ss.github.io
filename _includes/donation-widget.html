@@ -1,0 +1,21 @@
+{% assign donation = site.data.donations %}
+{% if donation.enabled %}
+{% assign percent = donation.collected | times: 100.0 | divided_by: donation.goal | at_most: 100 | round: 1 %}
+{% assign remaining = donation.goal | minus: donation.collected | at_least: 0 %}
+<link rel="stylesheet" href="{{ '/assets/css/donation-widget.css' | relative_url }}">
+<section class="camera-support" aria-label="Поддержать обновление фототехники">
+  <div class="camera-support__eyebrow">📷 Поддержать фотопроект</div>
+  <h2>Новая камера — новые кадры!</h2>
+  <p>Сбор средств на <strong>{{ donation.camera | escape }}</strong> — обновление моей фототехники для новых снимков и публикаций.</p>
+  <div class="camera-support__amounts">
+    <div><small>Собрано</small><strong>{{ donation.collected }} ₽</strong></div>
+    <div class="camera-support__goal"><small>Цель</small><strong>{{ donation.goal }} ₽</strong></div>
+  </div>
+  <div class="camera-support__progress" role="progressbar" aria-label="Прогресс сбора" aria-valuemin="0" aria-valuemax="{{ donation.goal }}" aria-valuenow="{{ donation.collected }}">
+    <div class="camera-support__fill" style="width: {{ percent }}%"></div>
+  </div>
+  <div class="camera-support__bottom"><span>Собрано {{ percent }}%</span><span>Осталось {{ remaining }} ₽</span></div>
+  <a class="camera-support__button" href="{{ donation.payment_url | escape }}" target="_blank" rel="noopener noreferrer">♥ Поддержать через Т-Банк</a>
+  <p class="camera-support__fineprint">Добровольная поддержка личного фотопроекта. Перевод осуществляется на странице Т-Банка. Данные о накоплениях обновляются вручную.</p>
+</section>
+{% endif %}
