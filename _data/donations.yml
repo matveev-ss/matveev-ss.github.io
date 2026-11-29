@@ -1,0 +1,7 @@
+# Обновляйте collected после сверки поступлений в Т-Банке.
+enabled: true
+title: "Поддержать обновление фототехники"
+camera: "Pentax K-3 Mark III"
+goal: 180000
+collected: 0
+payment_url: "https://t.tb.ru/pm_short/8L1he81k6sx"
