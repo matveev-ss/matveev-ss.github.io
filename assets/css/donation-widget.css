@@ -1,17 +1,51 @@
-.camera-support{border:1px solid var(--main-border-color,#555);border-radius:14px;padding:1.4rem;margin:1.5rem 0;background:var(--card-bg,transparent);color:var(--text-color,inherit);max-width:720px}
-.camera-support__eyebrow{text-transform:uppercase;letter-spacing:.045em;font-size:.78rem;font-weight:700;opacity:.75;margin-bottom:.6rem}
-.camera-support h2{margin:0 0 .6rem;font-size:1.4rem!important}
-.camera-support p{margin:.5rem 0 1.1rem}
-.camera-support__amounts{display:flex;justify-content:space-between;gap:1rem;margin:1rem 0 .7rem}
-.camera-support__amounts div{display:flex;flex-direction:column}
-.camera-support__amounts small{opacity:.7}
-.camera-support__amounts strong{font-size:1.55rem;line-height:1.3}
-.camera-support__goal{text-align:right}
-.camera-support__goal strong{font-size:1.15rem}
-.camera-support__progress{width:100%;height:12px;border-radius:99px;background:var(--main-border-color,#777);overflow:hidden}
-.camera-support__fill{height:100%;background:#279b70;border-radius:99px;transition:width .2s ease}
-.camera-support__bottom{display:flex;justify-content:space-between;gap:1rem;font-size:.81rem;opacity:.75;margin:.4rem 0 1.2rem}
-.camera-support__button{display:block!important;text-align:center;background:#177b59;color:#fff!important;text-decoration:none!important;border-radius:9px;padding:.78rem 1rem;font-weight:700}
-.camera-support__button:hover,.camera-support__button:focus{background:#116748;color:#fff!important}
-.camera-support .camera-support__fineprint{font-size:.78rem;opacity:.7;line-height:1.5;margin:1rem 0 0}
-@media(max-width:420px){.camera-support{padding:1rem}.camera-support__amounts strong{font-size:1.3rem}.camera-support__goal strong{font-size:1rem}.camera-support__bottom{font-size:.72rem}}
+/* NotaMaster / photo project support widget — works with light and dark site themes. */
+.camera-support {
+  box-sizing: border-box;
+  width: 100%; max-width: 860px;
+  margin: 1.5rem 0;
+  padding: clamp(1.1rem, 3.2vw, 2rem);
+  color: var(--text-color, inherit);
+  background: var(--card-bg, rgba(125, 125, 125, .045));
+  border: 1px solid var(--main-border-color, rgba(125, 125, 125, .28));
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .07);
+}
+.camera-support *, .camera-support *::before, .camera-support *::after { box-sizing: border-box; }
+.camera-support__content { display: grid; grid-template-columns: minmax(0, 1fr) 205px; gap: clamp(1rem, 3vw, 2rem); align-items: start; }
+.camera-support__main { min-width: 0; }
+.camera-support__eyebrow { display: flex; align-items: center; gap: .55rem; margin-bottom: .65rem; font-size: .73rem; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; opacity: .8; }
+.camera-support__dot { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: #30b58c; }
+.camera-support h2 { margin: 0 0 .75rem; font-size: clamp(1.3rem, 2.8vw, 1.85rem) !important; line-height: 1.2; letter-spacing: -.025em; }
+.camera-support .camera-support__description { margin: 0 0 1.3rem; line-height: 1.65; opacity: .86; font-size: .97rem; }
+.camera-support__amounts { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin: 0 0 .8rem; }
+.camera-support__amounts > div { display: flex; flex-direction: column; min-width: 0; }
+.camera-support__amounts small { font-size: .78rem; opacity: .65; margin-bottom: .15rem; }
+.camera-support__amounts strong { font-size: clamp(1.2rem, 2.8vw, 1.7rem); line-height: 1.25; letter-spacing: -.02em; white-space: nowrap; }
+.camera-support__goal { text-align: right; }
+.camera-support__goal strong { font-size: clamp(1.05rem, 2vw, 1.2rem); }
+.camera-support__progress { height: 11px; width: 100%; border-radius: 999px; overflow: hidden; background: var(--main-border-color, rgba(125, 125, 125, .28)); }
+.camera-support__fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, #18a779, #54c9a1); transition: width .3s ease; }
+.camera-support__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; margin: .45rem 0 1.2rem; font-size: .78rem; opacity: .74; }
+.camera-support__button { display: inline-flex !important; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .8rem 1.25rem; border-radius: 11px; background: #177b59; color: #fff !important; font-weight: 700; font-size: .95rem; line-height: 1.35; text-align: center; text-decoration: none !important; transition: background .16s ease, transform .16s ease; }
+.camera-support__button:hover { background: #116748; color: #fff !important; transform: translateY(-1px); }
+.camera-support__button:focus-visible, .camera-support__qr a:focus-visible { outline: 3px solid #35bd96; outline-offset: 4px; }
+.camera-support__qr { align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .55rem; padding: .65rem; border: 1px solid var(--main-border-color, rgba(125, 125, 125, .22)); border-radius: 14px; }
+.camera-support__qr a { display: block; width: 100%; max-width: 196px; border-radius: 8px; overflow: hidden; line-height: 0; background: #fff; }
+.camera-support__qr img { display: block; width: 100%; height: auto; aspect-ratio: 1; background: #fff; }
+.camera-support__qr span { text-align: center; font-size: .75rem; opacity: .7; }
+.camera-support .camera-support__fineprint { margin: 1.25rem 0 0; padding-top: .9rem; border-top: 1px solid var(--main-border-color, rgba(125, 125, 125, .2)); font-size: .78rem; opacity: .67; line-height: 1.55; }
+@media (max-width: 650px) {
+  .camera-support { border-radius: 16px; }
+  .camera-support__content { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .camera-support__button { display: flex !important; width: 100%; }
+  .camera-support__qr { align-self: auto; padding: 1rem; }
+  .camera-support__qr a { max-width: 180px; }
+}
+@media (max-width: 380px) {
+  .camera-support__amounts { align-items: start; }
+  .camera-support__amounts strong { font-size: 1.16rem; }
+  .camera-support__goal strong { font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .camera-support__fill, .camera-support__button { transition: none; }
+}
