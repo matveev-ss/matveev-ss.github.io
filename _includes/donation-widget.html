@@ -25,6 +25,7 @@
     </div>
 
     <aside class="camera-support__qr" aria-label="QR-код для перевода">
+      <div class="camera-support__qr-title">Перевод по QR-коду</div>
       <a href="{{ donation.payment_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Открыть сбор Т-Банка">
         <img src="{{ '/assets/images/photoproject_tbank_qr.png' | relative_url }}" alt="QR-код для поддержки фотопроекта через Т-Банк" width="196" height="196" loading="lazy">
       </a>
