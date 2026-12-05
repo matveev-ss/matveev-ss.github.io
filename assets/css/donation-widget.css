@@ -29,7 +29,7 @@
 .camera-support__button { display: inline-flex !important; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .8rem 1.25rem; border-radius: 11px; background: #177b59; color: #fff !important; font-weight: 700; font-size: .95rem; line-height: 1.35; text-align: center; text-decoration: none !important; transition: background .16s ease, transform .16s ease; }
 .camera-support__button:hover { background: #116748; color: #fff !important; transform: translateY(-1px); }
 .camera-support__button:focus-visible, .camera-support__qr a:focus-visible { outline: 3px solid #35bd96; outline-offset: 4px; }
-.camera-support__qr { align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .55rem; padding: .65rem; border: 1px solid var(--main-border-color, rgba(125, 125, 125, .22)); border-radius: 14px; }
+.camera-support__qr { align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: .55rem; padding: .65rem; border: 1px solid var(--main-border-color, rgba(125, 125, 125, .22)); border-radius: 14px; }
 .camera-support__qr a { display: block; width: 100%; max-width: 196px; border-radius: 8px; overflow: hidden; line-height: 0; background: #fff; }
 .camera-support__qr img { display: block; width: 100%; height: auto; aspect-ratio: 1; background: #fff; }
 .camera-support__qr span { text-align: center; font-size: .75rem; opacity: .7; }
