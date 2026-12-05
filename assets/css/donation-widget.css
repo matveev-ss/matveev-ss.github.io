@@ -58,3 +58,13 @@
     text-align: center;
     margin: 0 0 .25rem;
 }
+
+/* Кнопка поддержки на всю ширину левого блока */
+.camera-support__button {
+    display: flex !important;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
